@@ -12,7 +12,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "hono": "^5.0.3",
+    "hono": "^5.0.5",
     "tileify-ags": "^2.1.0"
   }
 }
